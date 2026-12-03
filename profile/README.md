@@ -11,7 +11,7 @@ instead of hiding them inside an unconstrained agent.
 
 | Repository | What it holds |
 |---|---|
-| [ledger-rag](https://github.com/Ledger-RAG/ledger-rag) | The backend, research workspace, ingestion pipeline, voice gateway, compute plane and evaluation suites |
+| [ledger-rag](https://github.com/Ledger-RAG/ledger-rag) | The backend, research workspace, ingestion pipeline, phone voice service, compute plane and evaluation suites |
 
 ## Highlights
 
